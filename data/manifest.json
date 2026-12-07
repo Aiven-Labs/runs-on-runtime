@@ -225,5 +225,12 @@
     "owner": "Aiven-Labs",
     "repo": "aiven-runtime-pg-mcp",
     "added": "2026-11-24"
+  },
+  {
+    "name": "ClickHouse MCP",
+    "owner": "Aiven-Labs",
+    "repo": "aiven-runtime-clickhouse-mcp",
+    "added": "2026-12-05",
+    "topics": ["clickhouse", "mcp", "analytics"]
   }
 ]
